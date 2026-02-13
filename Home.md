@@ -4,7 +4,7 @@
 
 Morning
 
-Amelia starts her morning routine with a cup of coffee and a moment of quiet reflection. “What went well yesterday?”she wonders, flipping through her blank journal. She’s tried to make journaling a habit, but it often feels unstructured, and she doesn’t know where to begin.
+Amelia starts her morning routine with a cup of coffee and a moment of quiet reflection. “What went well yesterday?” she wonders, flipping through her blank journal. She’s tried to make journaling a habit, but it often feels unstructured, and she doesn’t know where to begin.
 
 Late Morning
 
