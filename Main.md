@@ -49,9 +49,9 @@ Users stay **consistent**, feel more **in control**, and stay **motivated** by s
 ## Use Cases
 
 ### UC1: Navigation
-- FR1.1: The app shall show a menu when the app starts.  
+- [FR1.1: The app shall show a menu when the app starts.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/1)
 
-- FR1.2: The menu shall include:
+- [FR1.2: The menu shall include:](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/2)
   - Morning Reflection
   - Daily Check-in
   - Log a Moment
@@ -60,69 +60,69 @@ Users stay **consistent**, feel more **in control**, and stay **motivated** by s
   - Progress, Patterns & Old Entries
   - Edit Today's Entry  
 
-- FR1.3: Choosing any option shall open today’s journal entry or create one if it does not exist.  
+- [FR1.3: Choosing any option shall open today’s journal entry or create one if it does not exist.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/3)
 
-- FR1.4: The menu shall show past achievements again on their anniversary.  
+- [FR1.4: The menu shall show past achievements again on their anniversary.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/4)
 
-- NFR1.1: The app's menu should be structured and easy to understand.
+- [NFR1.1: The app's menu should be structured and easy to understand.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/5)
 
 ### UC2: Morning Reflection
 
-- FR2.1: When selected, the app shall ask, "What went well yesterday?"  
+- [FR2.1: When selected, the app shall ask, "What went well yesterday?"](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/6)
 
-- FR2.2: The app shall allow the user to enter their Morning Reflection and save their response.
+- [FR2.2: The app shall allow the user to enter their Morning Reflection and save their response.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/7)
 
-- NFR2.1: The app's Morning Reflection should be a clear starting point and encourage building a journaling habit.
+- [NFR2.1: The app's Morning Reflection should be a clear starting point and encourage building a journaling habit.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/8)
 
 ### UC3: Daily Check-in
 
-- FR3.1: When selected, the app shall ask the user to enter one good thing and one thing to improve.  
+- [FR3.1: When selected, the app shall ask the user to enter one good thing and one thing to improve.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/9)
 
-- FR3.2: The app shall allow the user to enter their Daily Check-in and save their response.
+- [FR3.2: The app shall allow the user to enter their Daily Check-in and save their response.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/10)
 
-- NFR3.1: The app's Daily Check-in shall promote mindfulness and encourage consistency.  
+- [NFR3.1: The app's Daily Check-in shall promote mindfulness and encourage consistency.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/11)
 
 ### UC4: Log a Moment
 
-- FR4.1: When selected, the app shall let the user describe a moment, choose a mood, and explain how they responded.  
+- [FR4.1: When selected, the app shall let the user describe a moment, choose a mood, and explain how they responded.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/12)
 
-- FR4.2: The app shall allow the user to log their Moment and save their response.  
+- [FR4.2: The app shall allow the user to log their Moment and save their response.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/13)
 
 
 ### UC5: Reflection
 
-- FR5.1: When selected, the app shall let the user reflect on a previously logged moment (i.e. UC4).  
+- [FR5.1: When selected, the app shall let the user reflect on a previously logged moment (i.e. UC4).](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/14)  
 
-- FR5.2: The app shall allow the user to enter their Reflection and save their response.
+- [FR5.2: The app shall allow the user to enter their Reflection and save their response.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/15)
 
-- NFR5.1: Reflections shall be focused on how to better respond to what happened in a moment (i.e. UC4).  
+- [NFR5.1: Reflections shall be focused on how to better respond to what happened in a moment (i.e. UC4).](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/16)
 
 
 ### UC6: Achievements & Small Wins
 
-- FR6.1: The app shall let users record an Achievement or Small win.  
+- [FR6.1: The app shall let users record an Achievement or Small win.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/17)
 
-- FR6.2: The app shall allow the user to enter their Achievement or Small Win and save their response.
+- [FR6.2: The app shall allow the user to enter their Achievement or Small Win and save their response.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/18)
 
-- NFR6.1: Logging achievements shall be made motivating.  
+- [NFR6.1: Logging achievements shall be made motivating.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/19)
 
 
 ### UC7: Progress, Patterns & Old Entries
-- FR7.1: When selected, the app shall show past entries, moments, and achievements.  
+- [FR7.1: When selected, the app shall show past entries, moments, and achievements.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/20)
 
-- FR7.2: The app shall let users filter entries by date, mood, or type.  
+- [FR7.2: The app shall let users filter entries by date, mood, or type.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/21)
 
-- FR7.3: The app shall show pattern summaries (e.g. monthly mood heat map or journaling hot streaks).  
+- [FR7.3: The app shall show pattern summaries (e.g. monthly mood heat map or journaling hot streaks).](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/22)  
 
-- NFR7.1: Summaries shall be easy to read and understand.  
+- [NFR7.1: Summaries shall be easy to read and understand.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/23)
 
 
 ### UC8: Edit Today's Entry
 
-- FR8.1: When selected, the app shall show today’s journal entry.  
+- [FR8.1: When selected, the app shall show today’s journal entry.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/24)
 
-- FR8.2: The app shall let the user change any part of today’s entry.  
+- [FR8.2: The app shall let the user change any part of today’s entry.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/25)
 
-- FR8.3: The app shall allow the user to save their edited response.
+- [FR8.3: The app shall allow the user to save their edited response.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/26)
 
 
