@@ -43,9 +43,7 @@ Develop a reflection journal application that guides users through structured da
   - Progress, Patterns & Old Entries
   - Edit Today's Entry  
 
-- [FR1.4: The menu shall show past achievements again on their anniversary.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/4)
-
-- [NFR1.1: The app's menu should be structured and easy to understand.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/5)
+- [NFR1.1: Users can reach any activity in ≤2 selections from launch.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/5)
 
 ### UC2: Morning Reflection
 
@@ -85,6 +83,8 @@ Develop a reflection journal application that guides users through structured da
 
 - [FR6.2: The app shall allow the user to enter their Achievement or Small Win and save their response.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/18)
 
+- [FR6.3: The menu shall show past achievements again on their anniversary.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/4)
+
 - [NFR6.1: Logging achievements shall be made motivating.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/19)
 
 
@@ -100,7 +100,7 @@ Develop a reflection journal application that guides users through structured da
 
 ### UC8: Revise Today’s Journal (Update Existing Entry)
 
-- [FR8.1: When selected, the app shall show today’s journal entry.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/24)
+- [FR8.1: When selected, the app shall load today’s previously saved journal entry (if it exists).](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/24)
 
 - [FR8.2: The app shall let the user change any part of today’s entry.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/25)
 
