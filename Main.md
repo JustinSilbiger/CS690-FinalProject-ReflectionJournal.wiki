@@ -107,3 +107,10 @@ Develop a reflection journal application that guides users through structured da
 - [FR8.3: The app shall allow the user to save their edited response.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/26)
 
 
+## Constraints:
+
+- User Interface: The application must be console-based.
+- Version: The application must use the latest .NET version (.NET 10).
+
+
+
