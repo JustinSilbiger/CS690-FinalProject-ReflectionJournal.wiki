@@ -24,34 +24,17 @@ At the end of the day, Amelia feels like she’s rushing through life without st
 
 ## Business Requirements
 
-### Purpose
-
-A .NET C# console application that guides users through **daily journaling** with simple prompts, helping them **build a reflection habit** and **track personal growth** over time.
-
-### Problem
-
-- Users **don't know where to start** with journaling.
-- They **can't stay consistent** without structure.
-- They have no way to **track stressful moments** or **spot patterns**.
-- They can't **record wins** or **look back** at their progress.
-
-### Solution
-
-- **Guide reflection** with console prompts instead of a blank page.
-- Let users **log one good thing and one thing to improve** daily.
-- **Log moments** with optional mood tags and **detect patterns** over time.
-- **Record achievements** and **view past entries** to track growth.
-
-### Outcomes
-
-Users stay **consistent**, feel more **in control**, and stay **motivated** by seeing their progress and patterns over time.
+Develop a reflection journal application that guides users through structured daily prompts (morning reflection, daily check-in, moment logging, and follow-up reflection), lets them record achievements and small wins, and provides access to past entries with filtering and readable pattern summaries so users can build a consistent journaling habit, identify mood/stress trends, and track personal growth over time.
 
 ## Use Cases
 
-### UC1: Navigation
-- [FR1.1: The app shall show a menu when the app starts.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/1)
+### UC1: Start Reflection Session
+- [FR1.1: The app shall allow the user to start or resume today's reflection session.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/1)
 
-- [FR1.2: The menu shall include:](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/2)
+- [FR1.2: If today’s journal entry does not exist, the app shall create it; otherwise it shall load it.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/2)
+
+
+- [FR1.3: The app shall present a main menu that lets the user choose a reflection activity.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/3)
   - Morning Reflection
   - Daily Check-in
   - Log a Moment
@@ -59,8 +42,6 @@ Users stay **consistent**, feel more **in control**, and stay **motivated** by s
   - Achievements & Small Wins
   - Progress, Patterns & Old Entries
   - Edit Today's Entry  
-
-- [FR1.3: Choosing any option shall open today’s journal entry or create one if it does not exist.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/3)
 
 - [FR1.4: The menu shall show past achievements again on their anniversary.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/4)
 
@@ -117,7 +98,7 @@ Users stay **consistent**, feel more **in control**, and stay **motivated** by s
 - [NFR7.1: Summaries shall be easy to read and understand.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/23)
 
 
-### UC8: Edit Today's Entry
+### UC8: Revise Today’s Journal (Update Existing Entry)
 
 - [FR8.1: When selected, the app shall show today’s journal entry.](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues/24)
 
