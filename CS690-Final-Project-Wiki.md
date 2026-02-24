@@ -1,5 +1,3 @@
-# CS690 Final Project Wiki
-
 ## Browse using the sidebar or the links below:
 ### - [Main Wiki](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/Main)
 ### - [Domain Model (class diagram)](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/Domain-Model)
