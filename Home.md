@@ -1,4 +1,4 @@
-# Welcome to my CS690 Final Project Wiki!
+# CS690 Final Project Wiki
 
 ## Browse the project using the sidebar or the links below:
 ### - [Main Wiki](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/Main)
