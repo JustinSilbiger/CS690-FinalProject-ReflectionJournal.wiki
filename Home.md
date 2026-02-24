@@ -5,7 +5,9 @@
 
 👉 [Activity Diagrams](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/Activity-Diagrams)
 
-👉 [Layered Architecture](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/Architecture)
+👉 [Architecture](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/Architecture)
+
+👉 [UI Design](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/UI-Design-Prototype)
 
 ---
 
