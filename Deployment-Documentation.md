@@ -2,8 +2,6 @@
 
 This page explains how to download and run Reflection Journal v1.0.0.
 
-👉 [Link to repository](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal)
-
 ## Requirements
 
 Before running, make sure you have:
