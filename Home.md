@@ -1,4 +1,4 @@
-## Browse using the sidebar or the links below:
+## Quick links:
 👉 [Main Wiki](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/Main)
 
 👉 [Activity Diagrams](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/Activity-Diagrams)
