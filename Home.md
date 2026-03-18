@@ -11,6 +11,10 @@
 
 👉 [UI Design](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/UI-Design-Prototype)
 
+👉 [User Documentation](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/User-Documentation
+)
+
+
 ---
 
 ↩️ [Back to README](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal)
