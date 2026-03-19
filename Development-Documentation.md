@@ -14,3 +14,10 @@
 2. `cd CS690-FinalProject-ReflectionJournal`
 
 3. `dotnet run --project myJournal`
+
+
+[![Issues](https://img.shields.io/github/issues/JustinSilbiger/CS690-FinalProject-ReflectionJournal)](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/issues)
+![Last Commit](https://img.shields.io/github/last-commit/JustinSilbiger/CS690-FinalProject-ReflectionJournal)
+![Repo Size](https://img.shields.io/github/repo-size/JustinSilbiger/CS690-FinalProject-ReflectionJournal)
+![C#](https://img.shields.io/badge/C%23-language-239120)
+![.NET](https://img.shields.io/badge/.NET-10.0-512BD4)
