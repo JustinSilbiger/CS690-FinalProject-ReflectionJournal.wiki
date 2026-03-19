@@ -3,7 +3,7 @@
 ### Tech Stack:
 
 - C#
-- .NET
+- .NET 10+
 - Spectre.Console
 - JSON file storage
 
@@ -19,7 +19,9 @@
 
 2. `cd CS690-FinalProject-ReflectionJournal`
 
-3. `dotnet run --project myJournal`
+3. `cd myJournal`
+
+4. `dotnet run`
 
 
 
