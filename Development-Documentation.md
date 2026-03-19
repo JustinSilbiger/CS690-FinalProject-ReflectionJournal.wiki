@@ -16,11 +16,8 @@
 ### Run from Source:
 
 1. `git clone https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal.git`
-
 2. `cd CS690-FinalProject-ReflectionJournal`
-
-3. `cd myJournal`
-
+3. `cd reflectionJournal/myJournal`
 4. `dotnet run`
 
 
