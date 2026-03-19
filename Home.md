@@ -7,6 +7,8 @@
 
 👉 [Deployment Documentation](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/Deployment-Documentation)
 
+👉 [Development Documentation](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/Development-Documentation)
+
 👉 [Domain Model (class diagram)](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/Domain-Model)
 
 👉 [UI Design](https://github.com/JustinSilbiger/CS690-FinalProject-ReflectionJournal/wiki/UI-Design-Prototype)
