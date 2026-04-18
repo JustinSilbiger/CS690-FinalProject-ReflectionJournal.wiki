@@ -1,6 +1,6 @@
 ## Overview
 
-This page explains how to download and run Reflection Journal v1.0.0.
+This page explains how to download and run Reflection Journal v3.0.0.
 
 ## Requirements
 
