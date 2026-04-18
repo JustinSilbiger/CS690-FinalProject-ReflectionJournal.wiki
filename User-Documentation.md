@@ -23,7 +23,7 @@ In the current version, the user can:
 
 3. Use the up and down arrow keys to move through the main menu, and press Enter to select an option.
 
-4. To begin journaling for the day, choose the option to start or resume today’s reflection session.
+4. To begin journaling for the day, choose the option to start or resume today’s reflection session. If no journal entry exists, it will be automatically created for you. Otherwise, it will load your previously saved entry.
 
 5. The app will guide you through prompts for today’s entry, including:
    - What went well yesterday?
